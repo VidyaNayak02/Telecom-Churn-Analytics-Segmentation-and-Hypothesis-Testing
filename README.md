@@ -195,13 +195,13 @@ These follow from the results above. They show association, not proven cause, so
 3. **Investigate fiber optic.** Fiber customers pay the most (about $92) and churn at 42%. Check price, service quality and competition in that segment.
 4. **Encourage automatic payment.** Electronic check users churn at 45%, against 15 to 17% for automatic payment. A small incentive to switch to bank transfer or card may help.
 
-## Limitations and Future Work
+## Limitations 
 
 - The data is a **single snapshot** from one company, so findings may not generalise.
 - The tests show **association, not causation**.
 - ANOVA's equal-variance assumption is not met (Levene's test), though the effects are large and the groups big.
 - The tenure segments come from K-Means on one variable, which behaves much like binning. The silhouette score favours k = 2, and k = 4 was chosen for interpretability.
-- Future work: add a Welch t-test notebook for churned vs retained customers, survival analysis of tenure, revenue-at-risk estimates, and a larger multi-company dataset.
+
 
 ## How to Run
 
