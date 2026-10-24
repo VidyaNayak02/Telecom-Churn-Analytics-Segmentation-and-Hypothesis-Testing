@@ -70,7 +70,7 @@ About **26.5%** of the 7,043 customers churned. The patterns below are all stati
 ## Repository Structure
 
 ```
-telecom-churn-analytics/
+Telecom-Churn-Segmentation-and-Hypothesis-Testing/
 ├── README.md
 ├── requirements.txt
 ├── data/
@@ -232,3 +232,5 @@ IBM Sample Data Sets, Telco Customer Churn (also available on Kaggle).
 Dr Arul Elango G
 Assistant Professor -Senior Scale
 MIT Manipal
+
+This project was completed as coursework for a Data Analytics course, applying exploratory data analysis, customer segmentation and hypothesis testing (Chi-Square and ANOVA) to the IBM Telco Customer Churn dataset.
