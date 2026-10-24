@@ -228,6 +228,11 @@ Run the notebooks in the order `01` to `05`. Notebook 01 creates `data/telco_cle
 
 IBM Sample Data Sets, Telco Customer Churn (also available on Kaggle).
 
+## Author
+Vidya Nayak
+BTech Computer Science and Engineering
+MIT Manipal
+
 ## Under the Guidance of
 Dr Arul Elango G
 Assistant Professor -Senior Scale
