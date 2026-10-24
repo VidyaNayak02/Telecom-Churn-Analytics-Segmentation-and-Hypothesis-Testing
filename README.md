@@ -154,22 +154,23 @@ $$\text{Cramér's } V = \sqrt{\frac{\chi^2}{N \cdot \min(r-1,\ c-1)}}$$
 
 $$F = \frac{SSB/(k-1)}{SSW/(N-k)} \qquad \eta^2 = \frac{SSB}{SSB + SSW}$$
 
-## Handwritten Cross-Check
+The folder `handwritten_cross_check/` holds scanned handwritten calculations for **all four chi-square tests** (tenure segment, internet service, contract and payment method). For each test the steps are:
 
-The folder `handwritten_cross_check/` holds scanned handwritten calculations for the **tenure segment chi-square test**. The steps are:
-
-1. Build the observed table (segment × churn).
+1. Build the observed table (group × churn) with row and column totals.
 2. Expected count for each cell = (row total × column total) / N.
-3. χ² = Σ (O − E)² / E, with df = (4 − 1)(2 − 1) = 3.
-4. Compare with the SciPy result.
+3. χ² = Σ (O − E)² / E, with df = (rows − 1)(columns − 1).
+4. Compare χ² with the critical value at α = 0.05 (5.991 for df = 2, 7.815 for df = 3), then decide.
+5. Cramér's V = √(χ² / (N × 1)), since every table has 2 columns.
+6. Compare with the SciPy result.
 
-| Statistic | By hand | SciPy (`chi2_contingency`) |
-|---|---|---|
-| χ² | _add your value_ | 853.29 |
-| Degrees of freedom | 3 | 3 |
-| Cramér's V | _add your value_ | 0.348 |
+| Test | df | χ² by hand | χ² SciPy | V by hand | V SciPy |
+|---|---|---|---|---|---|
+| Tenure segment | 3 | _add your value_ | 853.29 | _add your value_ | 0.348 |
+| Internet service | 2 | _add your value_ | 732.31 | _add your value_ | 0.322 |
+| Contract | 2 | _add your value_ | 1184.60 | _add your value_ | 0.410 |
+| Payment method | 3 | _add your value_ | 648.14 | _add your value_ | 0.303 |
 
-A 4 × 2 table gets no continuity correction in SciPy, so the hand result should match the code.
+None of these tables is 2 × 2, so SciPy applies no continuity correction and the hand results should match the code.
 
 ## Visual Highlights
 
