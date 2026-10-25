@@ -165,10 +165,10 @@ The folder `handwritten_cross_check/` holds scanned handwritten calculations for
 
 | Test | df | χ² by hand | χ² SciPy | V by hand | V SciPy |
 |---|---|---|---|---|---|
-| Tenure segment | 3 | _add your value_ | 853.29 | _add your value_ | 0.348 |
-| Internet service | 2 | _add your value_ | 732.31 | _add your value_ | 0.322 |
-| Contract | 2 | _add your value_ | 1184.60 | _add your value_ | 0.410 |
-| Payment method | 3 | _add your value_ | 648.14 | _add your value_ | 0.303 |
+| Tenure segment | 3 | 853.30 | 853.29 | 0.348 | 0.348 |
+| Internet service | 2 | 732.38| 732.31 | 0.322 | 0.322 |
+| Contract | 2 | 1184.58 | 1184.60 | 0.410| 0.410 |
+| Payment method | 3 | 648.15 | 648.14 | 0.303 | 0.303 |
 
 None of these tables is 2 × 2, so SciPy applies no continuity correction and the hand results should match the code.
 
