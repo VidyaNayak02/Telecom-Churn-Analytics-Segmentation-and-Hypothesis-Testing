@@ -63,7 +63,7 @@ About **26.5%** of the 7,043 customers churned. The patterns below are all stati
 
 **Cleaning steps**
 - `TotalCharges` was stored as text. It was converted to numeric, which exposed 11 blank values (all customers with `tenure = 0`).
-- Those 11 values were filled with the median, since `TotalCharges` is right-skewed (skewness about 0.96).
+- Those 11 values were filled with 0, because these customers have just joined and have not been billed yet.
 - Whitespace was stripped from text columns, and `SeniorCitizen` was mapped from 0/1 to No/Yes.
 - No duplicate rows or duplicate customer IDs were found.
 
@@ -166,7 +166,7 @@ The folder `handwritten_cross_check/` holds scanned handwritten calculations for
 | Test | df | χ² by hand | χ² SciPy | V by hand | V SciPy |
 |---|---|---|---|---|---|
 | Tenure segment | 3 | 853.30 | 853.29 | 0.348 | 0.348 |
-| Internet service | 2 | 732.38| 732.31 | 0.322 | 0.322 |
+| Internet service | 2 | 732.28| 732.31 | 0.322 | 0.322 |
 | Contract | 2 | 1184.58 | 1184.60 | 0.410| 0.410 |
 | Payment method | 3 | 648.15 | 648.14 | 0.303 | 0.303 |
 
