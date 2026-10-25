@@ -5,7 +5,7 @@
 ![Tests](https://img.shields.io/badge/Tests-Chi--Square%20%7C%20ANOVA-purple)
 ![Dataset](https://img.shields.io/badge/Dataset-IBM%20Telco%20Churn-green)
 
-Which customers leave a telecom company, and is the difference between customer groups real or just random? This project cleans the IBM Telco dataset, explores it with 13 plots, segments customers by tenure, and tests what drives churn with **Chi-Square** and **one-way ANOVA**. Every key result is also calculated by hand and cross-checked against SciPy.
+Which customers leave a telecom company, and is the difference between customer groups real or just random? This project cleans the IBM Telco dataset, explores it with 13 plots, segments customers by tenure, and tests what drives churn with **Chi-Square** and **one-way ANOVA**. The four chi-square tests are also calculated by hand and cross-checked against SciPy..
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@ Which customers leave a telecom company, and is the difference between customer 
 8. [Handwritten Cross-Check](#handwritten-cross-check)
 9. [Visual Highlights](#visual-highlights)
 10. [Business Recommendations](#business-recommendations)
-11. [Limitations and Future Work](#limitations-and-future-work)
+11. [Limitations](#limitations)
 12. [How to Run](#how-to-run)
 13. [Libraries Used](#libraries-used)
 14. [Source](#source)
@@ -42,7 +42,7 @@ About **26.5%** of the 7,043 customers churned. The patterns below are all stati
 | 2 | **New customers are the most likely to leave** | Churn falls from 45.6% in the newest tenure segment (0 to 16 months) to 7.3% in the longest (58 to 72 months) |
 | 3 | **Fiber optic customers churn far more than others** | Fiber 41.9%, DSL 19.0%, no internet 7.4% |
 | 4 | **Electronic check users churn the most** | Electronic check 45.3%, mailed check 19.1%, bank transfer 16.7%, credit card 15.2% |
-| 5 | **Churned customers are newer and pay more** | Median tenure about 10 vs 38 months, median monthly charge about $79 vs $64 |
+| 5 | **Churned customers are newer and pay more** | Median tenure about 10 vs 38 months, median monthly charge about  $80 vs $64 |
 | 6 | **Internet service almost fully explains monthly charges** | Fiber about $92, DSL about $58, no internet about $21 (η² = 0.82) |
 | 7 | **Longer contracts mean longer stays** | Average tenure 18, 42 and 57 months for month-to-month, one-year and two-year (η² = 0.46) |
 | 8 | **Tenure segment has only a small effect on monthly charges** | η² = 0.056, so a very small p-value does not always mean an important difference |
@@ -104,7 +104,7 @@ Run the notebooks in order. Notebooks 02, 04 and 05 do not change the data files
 3. **Segment:** group customers by tenure with K-Means (see below).
 4. **Test hypotheses:** Chi-Square for two categorical variables, ANOVA for a numeric variable across 3 or more groups. Significance level α = 0.05.
 5. **Measure effect size:** Cramér's V for chi-square, η² for ANOVA. With 7,043 customers even small differences become significant, so effect size shows what actually matters.
-6. **Cross-check by hand:** one test is worked out on paper from the formula and compared with SciPy.
+6. **Cross-check by hand:** all four chi-square tests are worked out on paper from the formula and compared with SciPy..
 
 Categorical variables are used with their original labels, so no encoding was needed for these tests.
 
@@ -207,8 +207,8 @@ These follow from the results above. They show association, not proven cause, so
 ## How to Run
 
 ```bash
-git clone <your-repo-url>
-cd telecom-churn-analytics
+git clone https://github.com/VidyaNayak02/Telecom-Churn-Segmentation-and-Hypothesis-Testing
+cd Telecom-Churn-Segmentation-and-Hypothesis-Testing
 pip install -r requirements.txt
 jupyter notebook
 ```
