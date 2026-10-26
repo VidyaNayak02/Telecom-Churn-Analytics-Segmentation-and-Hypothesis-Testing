@@ -70,7 +70,7 @@ About **26.5%** of the 7,043 customers churned. The patterns below are all stati
 ## Repository Structure
 
 ```
-Telecom-Churn-Segmentation-and-Hypothesis-Testing/
+Telecom Churn Analytics: Segmentation and Hypothesis Testing/
 ├── README.md
 ├── requirements.txt
 ├── data/
@@ -207,8 +207,8 @@ These follow from the results above. They show association, not proven cause, so
 ## How to Run
 
 ```bash
-git clone https://github.com/VidyaNayak02/Telecom-Churn-Segmentation-and-Hypothesis-Testing
-cd Telecom-Churn-Segmentation-and-Hypothesis-Testing
+git clone https://github.com/VidyaNayak02/Telecom-Churn-Analytics-Segmentation-and-Hypothesis-Testing
+cd Telecom-Churn-Analytics-Segmentation-and-Hypothesis-Testing
 pip install -r requirements.txt
 jupyter notebook
 ```
