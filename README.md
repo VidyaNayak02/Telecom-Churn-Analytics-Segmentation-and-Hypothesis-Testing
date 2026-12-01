@@ -1,5 +1,3 @@
-
-
 # Telecom Churn Analytics: Segmentation, Hypothesis Testing and Prediction
 
 Which customers leave a telecom company, and are the differences between customer groups real or just random? This project cleans the IBM Telco dataset, explores it with 13 plots, segments customers by tenure, tests what is associated with churn using Chi-Square and one-way ANOVA (the Chi-Square tests are also worked out by hand and cross-checked against SciPy), and trains two models to predict churn.
@@ -134,6 +132,7 @@ All 15 figures are in the `images/` folder.
 | Churn rate by contract type | Churn rate by payment method |
 | ![Tenure vs monthly charges](images/07_scatter_tenure_monthlycharges.png) | ![Churn by tenure](images/11_line_churn_by_tenure.png) |
 | Churned customers cluster at short tenure | Churn rate falls as tenure rises |
+
 
 ## Business Recommendations
 
